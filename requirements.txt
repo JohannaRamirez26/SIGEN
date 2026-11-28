@@ -1,0 +1,11 @@
+altair
+holidays
+openpyxl
+pandas
+plotly
+pyotp
+python-docx
+qrcode
+reportlab
+requests
+streamlit

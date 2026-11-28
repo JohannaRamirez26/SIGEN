@@ -1,0 +1,2 @@
+import financiera_sim
+financiera_sim.consultar_aprobados()
