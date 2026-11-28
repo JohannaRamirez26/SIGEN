@@ -1,3 +1,7 @@
+import os as _os_tz, time as _time_tz
+_os_tz.environ["TZ"] = "America/Bogota"
+if hasattr(_time_tz, "tzset"):
+    _time_tz.tzset()
 import io
 import streamlit as st
 import sel_vacio  # listas desplegables vacías
