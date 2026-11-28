@@ -240,7 +240,7 @@ def _estados_html(d):
             try:
                 import datetime as _d0
                 _seg = (_d0.datetime.now() - _d0.datetime.utcnow()).total_seconds()
-                _off = _d0.timedelta(hours=round(_seg / 3600))
+                _off = _d0.timedelta(hours=-5)  # hora de Colombia fija (la nube corre en UTC)
                 ult = (_d0.datetime.strptime(ult, "%Y-%m-%d %H:%M") + _off).strftime("%Y-%m-%d %H:%M")
             except Exception:
                 pass
